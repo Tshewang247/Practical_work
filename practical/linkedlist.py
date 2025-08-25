@@ -1,1 +1,1 @@
-print("mf")
+print("m")
